@@ -89,8 +89,8 @@ Pengujian dijalankan langsung terhadap server lokal Apache (`http://localhost/mi
 | `index.php`, `proses.php`, `style.css`, `README.md` tersedia | Sudah |
 | Uji normal, gagal, dan batas dicatat dari hasil aktual | Sudah |
 | Atribut sementara (`novalidate` / pelepasan `maxlength` / `nama[]`) telah dipulihkan | Sudah |
-| Repository serta video dapat diperiksa | Belum dibuat (menyusul) |
+| Repository serta video dapat diperiksa | Repository sudah tersedia; video menyusul |
 
 ## Luaran Akhir
-- **Tautan repository**: Belum dibuat (menyusul)
+- **Tautan repository**: https://github.com/daivafzn-sketch/buku-tamu
 - **Tautan video demonstrasi (maks. 3 menit)**: Belum dibuat (menyusul)

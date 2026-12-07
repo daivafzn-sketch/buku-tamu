@@ -80,7 +80,7 @@
 ## 6. Checkpoint dan Daftar Sebelum Pengumpulan (12.8)
 
 - **Demonstrasi**: siap
-- **Bagian yang masih perlu dibantu**: (tidak ada — tinggal pembuatan repository GitHub dan perekaman video demonstrasi maks. 3 menit)
+- **Bagian yang masih perlu dibantu**: (tidak ada — repository GitHub sudah dibuat di https://github.com/daivafzn-sketch/buku-tamu; tinggal perekaman video demonstrasi maks. 3 menit)
 - **Catatan dosen**: .......................................................................................
 
 | Pemeriksaan | Status mahasiswa |
@@ -88,7 +88,7 @@
 | `index.php`, `proses.php`, `style.css`, `README.md` tersedia | Sudah |
 | Uji normal, gagal, dan batas dicatat | Sudah |
 | Atribut sementara telah dipulihkan (`novalidate`, `maxlength`, `name="nama"`) | Sudah |
-| Repository serta video dapat diperiksa | Belum dibuat (menyusul) |
+| Repository serta video dapat diperiksa | Repository sudah tersedia (`https://github.com/daivafzn-sketch/buku-tamu`); video menyusul |
 
 ---
 
