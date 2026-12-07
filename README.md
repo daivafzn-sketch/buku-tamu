@@ -1,8 +1,8 @@
 # Buku Tamu Kampus
 
 ## Identitas
-- **Nama**: (isi nama lengkap Anda)
-- **NIM**: (isi NIM Anda)
+- **Nama**: Daiva Fauzani Aqil Susilo
+- **NIM**: A12.2025.07429
 - **Akun Git**: `daivafzn-sketch`
 - **Tema**: Buku Tamu
 
@@ -28,6 +28,7 @@ Aplikasi Buku Tamu Kampus menerima tiga input pengguna (`nama`, `email`, dan `pe
 - `style.css` — Penataan tampilan form dan halaman respons agar responsif, memiliki indikator fokus keyboard (`:focus-visible`), serta mempertahankan baris baru pada pesan (`.pesan { white-space: pre-wrap; }`).
 - `latihan.php` — Berkas percobaan variabel dan percabangan PHP dari Minggu 10.
 - `cek-lingkungan.php` — Alat bantu lokal untuk memeriksa versi PHP dan ketersediaan ekstensi `mbstring`.
+- `LEMBAR_KERJA.md` — Lembar kerja Minggu 12, tabel catatan hasil pengujian, jawaban checkpoint & refleksi 12.8, serta rencana video demonstrasi.
 - `README.md` — Dokumentasi proyek, aturan input, hasil uji aktual, dan catatan perbaikan.
 
 ## Aturan Input (Validasi Server Setelah `trim`)
@@ -88,8 +89,8 @@ Pengujian dijalankan langsung terhadap server lokal Apache (`http://localhost/mi
 | `index.php`, `proses.php`, `style.css`, `README.md` tersedia | Sudah |
 | Uji normal, gagal, dan batas dicatat dari hasil aktual | Sudah |
 | Atribut sementara (`novalidate` / pelepasan `maxlength` / `nama[]`) telah dipulihkan | Sudah |
-| Repository serta video dapat diperiksa | Perlu diisi tautan & push ke remote |
+| Repository serta video dapat diperiksa | Belum dibuat (menyusul) |
 
 ## Luaran Akhir
-- **Tautan repository**: (isi tautan repository GitHub Anda setelah push)
-- **Tautan video demonstrasi (maks. 3 menit)**: (isi tautan video demonstrasi Anda)
+- **Tautan repository**: Belum dibuat (menyusul)
+- **Tautan video demonstrasi (maks. 3 menit)**: Belum dibuat (menyusul)
